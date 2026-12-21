@@ -22,7 +22,8 @@ print(f"The sum of all elements in the list is: {total}")
 ```
 ## Output
 
-<img width="511" height="194" alt="{E6DA6F42-8FE5-4035-9874-7AD3FDD0CD47}" src="https://github.com/user-attachments/assets/f361a676-7029-40a7-adaa-1fce4c167ed4" />
+<img width="926" height="208" alt="image" src="https://github.com/user-attachments/assets/3fab5fd4-d0da-4388-b246-3a164751ea4a" />
+
 
 ## Result
 Thus, the Python program to calculate the sum of all elements in a list using the built-in sum() function was successfully implemented and executed, and the output was verified.
@@ -58,7 +59,8 @@ print(f"The words that do not contain the letter 'e' are: {l1}")
 ```
 ## Output
 
-<img width="834" height="188" alt="{E4EE54E7-D33F-42D0-A3D1-04EE38485F17}" src="https://github.com/user-attachments/assets/3b0932f9-eb2f-4361-a3bf-2aabfb6ba073" />
+<img width="925" height="252" alt="image" src="https://github.com/user-attachments/assets/45b3d738-cc0f-44ac-9fc6-2edb01327a99" />
+
 
 ## Result
 Thus, the Python program to filter and display words that do not contain the letter 'e' using regular expressions was successfully implemented and executed, and the output was verified.
@@ -96,7 +98,8 @@ print(f"The modified string is: {remove(s)}")
 ```
 ## Output
 
-<img width="472" height="220" alt="{F7F23A2B-D466-45E2-8B35-ADE7BEA66765}" src="https://github.com/user-attachments/assets/37354af3-3b94-4aa9-a3f3-1d3ce9a7b264" />
+<img width="926" height="198" alt="image" src="https://github.com/user-attachments/assets/3eb5fa8d-1e7d-4c3f-9e50-b18c361beb45" />
+
 
 ## Result
 Thus, the Python program to remove a character at a specified index from a string was successfully implemented and executed, and the output was verified.
@@ -127,7 +130,8 @@ else:
 ```
 ## Output
 
-<img width="541" height="213" alt="{0911D2B8-BCD4-458F-8936-1D482F4929EE}" src="https://github.com/user-attachments/assets/8da766a3-045d-4946-b46a-20d50e5ec37c" />
+<img width="926" height="208" alt="image" src="https://github.com/user-attachments/assets/f54c405f-623c-4b4b-b162-b1ce03fdf3ad" />
+
 
 ## Result
 Thus, the Python program to check whether the string "google" is a palindrome using string slicing was successfully implemented and executed, and the output was verified.
@@ -153,7 +157,8 @@ print(f"Is 8 present in the tuple? {(8 in x)}")
 ```
 ## Output
 
-<img width="540" height="253" alt="{8E70BF91-FD2D-4B59-A5E3-F7EBC08455EA}" src="https://github.com/user-attachments/assets/0d262f20-7a20-42b5-8050-beeb1ad53f1c" />
+<img width="922" height="218" alt="image" src="https://github.com/user-attachments/assets/fae6b5e6-9225-48c3-98e3-252a0deed233" />
+
 
 ## Result
 Thus, the Python program to check the presence of elements 'n' and 8 in a tuple using the in operator was successfully implemented and executed, and the output was verified.
