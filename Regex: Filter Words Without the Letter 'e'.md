@@ -35,7 +35,3 @@ print(f"The words that do not contain the letter 'e' are: {l1}")
 ## Result
 Thus, the Python program to filter and display words that do not contain the letter 'e' using regular expressions was successfully implemented and executed, and the output was verified.
 
-
-
-## Result
-Thus, the Python program to check the presence of elements 'n' and 8 in a tuple using the in operator was successfully implemented and executed, and 
